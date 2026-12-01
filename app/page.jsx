@@ -16,7 +16,7 @@ export default function HomePage() {
       <section className="hero">
         <div className="container hero-layout">
           <div className="hero-content">
-            <p className="eyebrow">Cuidado que transforma</p>
+            <p className="eyebrow eyebrow--light">Cuidado que transforma</p>
             <h1>Seu estofado renovado, com cuidado de verdade.</h1>
             <p className="hero-description">
               Higienização profissional para sofás, colchões, cadeiras e muito mais. Mais cuidado para os seus espaços e para o seu dia a dia.
@@ -25,22 +25,18 @@ export default function HomePage() {
               <a className="button button--green" href={contact.whatsappHref} target="_blank" rel="noreferrer">
                 Peça seu orçamento <span aria-hidden="true">↗</span>
               </a>
-              <Link className="button button--outline button--outline-dark" href="/servicos">Conheça os serviços</Link>
+              <Link className="button button--outline" href="/servicos">Conheça os serviços</Link>
             </div>
             <div className="hero-note"><span className="hero-note-dot" /> Atendimento pelo WhatsApp e telefone</div>
           </div>
           <figure className="hero-image">
             <Image
-              src="/img/hero-sofa-limpo.png"
-              alt="Sofá bege higienizado em uma sala iluminada e acolhedora"
+              src="/img/hero-sofa-home-cutout-final.png"
+              alt="Sofá bege de três lugares com tecido limpo"
               fill
               priority
               sizes="(max-width: 760px) 100vw, 52vw"
             />
-            <figcaption className="hero-image-caption">
-              <span>Higienização profissional</span>
-              <strong>Conforto renovado, casa mais leve</strong>
-            </figcaption>
           </figure>
         </div>
       </section>
