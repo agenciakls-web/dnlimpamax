@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import Link from "next/link"
-import { contact, navigation, services } from "@/lib/site-data"
+import { contact, navigation, services } from "@/app/site-data"
 
 function closeNavigationMenus(event) {
   const header = event.currentTarget.closest(".site-header")
@@ -64,20 +64,20 @@ export default function SiteHeader() {
     <>
       <div className="topbar">
         <div className="container topbar-inner">
-          <a href={contact.phoneHref}>
-            <span className="topbar-label">Ligue para nós</span> {contact.phone}
+          <a href={contact.phoneHref} target="_blank" rel="noreferrer">
+            <span className="topbar-label">Chame no WhatsApp</span> {contact.phone}
           </a>
           <a href={contact.emailHref}>{contact.email}</a>
         </div>
       </div>
       <header className="site-header">
         <div className="container header-inner">
-          <Link className="brand" href="/" aria-label="MaxClean — página inicial" onClick={closeNavigationMenus}>
+          <Link className="brand" href="/" aria-label="DN Limpa Max — página inicial" onClick={closeNavigationMenus}>
             <Image
-              src="/img/logo.png"
-              alt="MaxClean"
+              src="/img/logo-dn-limpa-max.png"
+              alt="DN Limpa Max"
               width={196}
-              height={58}
+              height={120}
               priority
               sizes="196px"
             />

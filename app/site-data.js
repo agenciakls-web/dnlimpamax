@@ -1,15 +1,15 @@
 export const contact = {
-  phone: "(21) 99606-4692",
-  phoneHref: "tel:+5521996064692",
-  whatsappNumber: "5521996064692",
-  email: "contato@maxclean.com.br",
-  emailHref: "mailto:contato@maxclean.com.br",
+  phone: "+55 21 97650-2597",
+  phoneHref: "https://wa.me/5521976502597?text=Ol%C3%A1%2C%20vim%20pelo%20site!",
+  whatsappNumber: "5521976502597",
+  email: "dnlimpamax@gmail.com",
+  emailHref: "mailto:dnlimpamax@gmail.com",
   whatsappHref:
-    "https://wa.me/5521996064692?text=Ol%C3%A1,%20gostaria%20de%20or%C3%A7amento!",
+    "https://wa.me/5521976502597?text=Ol%C3%A1%2C%20vim%20pelo%20site!",
 }
 
 export function getServiceWhatsAppHref(serviceTitle) {
-  const message = encodeURIComponent(`Olá, gostaria de solicitar um orçamento para ${serviceTitle}.`)
+  const message = encodeURIComponent("Olá, vim pelo site!")
   return `https://wa.me/${contact.whatsappNumber}?text=${message}`
 }
 
@@ -65,7 +65,7 @@ export const services = [
     description: "Limpeza profissional para tapetes de diferentes ambientes.",
     lead: "Cuide dos tapetes da sua casa ou empresa com atendimento profissional e atenção às características de cada peça.",
     detailTitle: "Cuidado sob medida para cada tapete.",
-    detailDescription: "Tamanho, material e uso variam de um tapete para outro. Converse com a MaxClean para explicar sua necessidade e receber orientação sobre o atendimento.",
+    detailDescription: "Tamanho, material e uso variam de um tapete para outro. Converse com a DN Limpa Max para explicar sua necessidade e receber orientação sobre o atendimento.",
     benefits: [
       "Atendimento para tapetes de diferentes ambientes.",
       "Atenção às características e ao material da peça.",
@@ -78,7 +78,7 @@ export const services = [
     slug: "limpeza-de-ar-condicionado",
     title: "Ar-condicionado",
     description: "Limpeza para contribuir com o cuidado e a manutenção do aparelho.",
-    lead: "Inclua a limpeza do ar-condicionado na rotina de cuidado do seu ambiente com orientação da equipe MaxClean.",
+    lead: "Inclua a limpeza do ar-condicionado na rotina de cuidado do seu ambiente com orientação da equipe DN Limpa Max.",
     detailTitle: "Mais atenção à limpeza do seu aparelho.",
     detailDescription: "A limpeza contribui para o cuidado e a manutenção do equipamento. Fale com a equipe para explicar o modelo do aparelho e entender como funciona o atendimento.",
     benefits: [
@@ -125,7 +125,7 @@ export const services = [
     description: "Conte com uma equipe preparada para avaliar cada necessidade.",
     lead: "Tem uma peça ou superfície que precisa de atenção especial? Conte à equipe o que você precisa e receba orientação.",
     detailTitle: "Uma solução conversada para a sua necessidade.",
-    detailDescription: "Cada ambiente e material pode exigir um cuidado diferente. A equipe MaxClean entende o seu caso e ajuda a identificar o próximo passo antes de combinar o atendimento.",
+    detailDescription: "Cada ambiente e material pode exigir um cuidado diferente. A equipe DN Limpa Max entende o seu caso e ajuda a identificar o próximo passo antes de combinar o atendimento.",
     benefits: [
       "Espaço para explicar necessidades específicas.",
       "Orientação inicial antes de definir o serviço.",

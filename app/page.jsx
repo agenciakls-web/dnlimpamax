@@ -2,7 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 import SectionHeading from "@/components/section-heading"
 import ServiceGrid from "@/components/service-grid"
-import { contact } from "@/lib/site-data"
+import { contact } from "@/app/site-data"
 
 const results = [
   { image: "/img/resultados/antes-depois-1.jpg", alt: "Resultado de higienização de estofado — antes e depois" },
@@ -64,12 +64,12 @@ export default function HomePage() {
               fill
               sizes="(max-width: 800px) 100vw, 50vw"
             />
-            <div className="image-caption"><span>MaxClean</span><strong>Um novo cuidado para sua casa</strong></div>
+            <div className="image-caption"><span>DN Limpa Max</span><strong>Um novo cuidado para sua casa</strong></div>
           </div>
           <div className="benefits-copy">
             <SectionHeading
               align="left"
-              eyebrow="Por que escolher a MaxClean"
+              eyebrow="Por que escolher a DN Limpa Max"
               title="Mais conforto começa com um ambiente bem cuidado."
               description="Nossa equipe avalia cada necessidade para indicar o cuidado adequado ao seu estofado."
             />
@@ -88,13 +88,13 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="Nosso trabalho"
             title="Resultados que renovam os ambientes"
-            description="Cada peça recebe atenção especial. Veja alguns registros do trabalho da MaxClean."
+            description="Cada peça recebe atenção especial. Veja alguns registros do trabalho da DN Limpa Max."
           />
           <div className="results-grid">
             {results.map((result, index) => (
               <figure className="result-card" key={result.image}>
                 <Image src={result.image} alt={result.alt} fill sizes="(max-width: 700px) 100vw, 33vw" />
-                <figcaption><span>0{index + 1}</span><strong>Higienização MaxClean</strong></figcaption>
+                <figcaption><span>0{index + 1}</span><strong>Higienização DN Limpa Max</strong></figcaption>
               </figure>
             ))}
           </div>
@@ -117,7 +117,7 @@ export default function HomePage() {
           <div>
             <p className="eyebrow eyebrow--light">Seu próximo passo</p>
             <h2>Vamos cuidar melhor dos seus estofados?</h2>
-            <p>Converse com a equipe MaxClean e solicite seu orçamento.</p>
+            <p>Converse com a equipe DN Limpa Max e solicite seu orçamento.</p>
           </div>
           <a className="button button--white" href={contact.whatsappHref} target="_blank" rel="noreferrer">Chamar no WhatsApp <span aria-hidden="true">↗</span></a>
         </div>

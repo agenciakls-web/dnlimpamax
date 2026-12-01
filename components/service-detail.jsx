@@ -2,7 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 import SectionHeading from "@/components/section-heading"
 import ServiceGrid from "@/components/service-grid"
-import { contact, getServiceWhatsAppHref, services } from "@/lib/site-data"
+import { contact, getServiceWhatsAppHref, services } from "@/app/site-data"
 
 const processSteps = [
   {
@@ -29,20 +29,20 @@ export default function ServiceDetail({ service }) {
         <div className="container service-detail-hero-layout">
           <div className="service-detail-copy">
             <Link className="service-breadcrumb" href="/servicos">← Todos os serviços</Link>
-            <p className="eyebrow eyebrow--light">Serviço MaxClean</p>
+            <p className="eyebrow eyebrow--light">Serviço DN Limpa Max</p>
             <h1>{service.title}</h1>
             <p className="service-detail-lead">{service.lead}</p>
             <div className="hero-actions">
               <a className="button button--green" href={serviceWhatsAppHref} target="_blank" rel="noreferrer">
                 Solicitar orçamento <span aria-hidden="true">↗</span>
               </a>
-              <a className="button button--outline" href={contact.phoneHref}>Ligar para a equipe</a>
+              <a className="button button--outline" href={contact.phoneHref} target="_blank" rel="noreferrer">Chamar no WhatsApp</a>
             </div>
-            <p className="service-detail-note">Atendimento direto com a equipe MaxClean.</p>
+            <p className="service-detail-note">Atendimento direto com a equipe DN Limpa Max.</p>
           </div>
           <figure className="service-detail-image">
             <Image src={service.image} alt={service.alt} fill priority sizes="(max-width: 760px) 100vw, 50vw" />
-            <figcaption>{service.title} <span aria-hidden="true">·</span> MaxClean</figcaption>
+            <figcaption>{service.title} <span aria-hidden="true">·</span> DN Limpa Max</figcaption>
           </figure>
         </div>
       </section>
@@ -103,7 +103,7 @@ export default function ServiceDetail({ service }) {
           </div>
           <div className="service-faq-cta">
             <p>Quer conversar sobre {service.title.toLowerCase()}?</p>
-            <a className="text-link" href={serviceWhatsAppHref} target="_blank" rel="noreferrer">Fale com a equipe MaxClean <span aria-hidden="true">→</span></a>
+            <a className="text-link" href={serviceWhatsAppHref} target="_blank" rel="noreferrer">Fale com a equipe DN Limpa Max <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>

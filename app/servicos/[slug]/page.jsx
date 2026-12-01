@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation"
 import ServiceDetail from "@/components/service-detail"
-import { services } from "@/lib/site-data"
+import { services } from "@/app/site-data"
 
 export const dynamicParams = false
 
@@ -17,14 +17,14 @@ export async function generateMetadata({ params }) {
   }
 
   const title = `${service.title} no Rio de Janeiro`
-  const description = `${service.description} Solicite um orçamento à equipe MaxClean.`
+  const description = `${service.description} Solicite um orçamento à equipe DN Limpa Max.`
 
   return {
     title,
     description,
     alternates: { canonical: `/servicos/${service.slug}` },
     openGraph: {
-      title: `${title} | MaxClean`,
+      title: `${title} | DN Limpa Max`,
       description,
       images: [service.image],
       locale: "pt_BR",

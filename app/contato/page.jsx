@@ -1,9 +1,9 @@
 import SectionHeading from "@/components/section-heading"
-import { contact } from "@/lib/site-data"
+import { contact } from "@/app/site-data"
 
 export const metadata = {
   title: "Contato",
-  description: "Fale com a MaxClean para tirar dúvidas ou solicitar um orçamento.",
+  description: "Fale com a DN Limpa Max para tirar dúvidas ou solicitar um orçamento.",
 }
 
 export default function ContactPage() {
@@ -13,7 +13,7 @@ export default function ContactPage() {
         <div className="container subpage-hero-content">
           <p className="eyebrow eyebrow--light">Estamos por aqui</p>
           <h1>Vamos conversar sobre o que você precisa?</h1>
-          <p>Escolha seu canal preferido e fale diretamente com a equipe MaxClean.</p>
+          <p>Escolha seu canal preferido e fale diretamente com a equipe DN Limpa Max.</p>
         </div>
       </section>
       <section className="section contact-page-section">
@@ -23,13 +23,13 @@ export default function ContactPage() {
             <a className="contact-option contact-option--primary" href={contact.whatsappHref} target="_blank" rel="noreferrer">
               <span className="contact-option-label">Resposta rápida</span>
               <h2>WhatsApp</h2>
-              <p>Envie uma mensagem para a equipe MaxClean.</p>
+              <p>Envie uma mensagem para a equipe DN Limpa Max.</p>
               <strong>{contact.phone} <span aria-hidden="true">↗</span></strong>
             </a>
-            <a className="contact-option" href={contact.phoneHref}>
-              <span className="contact-option-label">Prefere ligar?</span>
+            <a className="contact-option" href={contact.phoneHref} target="_blank" rel="noreferrer">
+              <span className="contact-option-label">Prefere WhatsApp?</span>
               <h2>Telefone</h2>
-              <p>Converse com a equipe por chamada.</p>
+              <p>Converse com a equipe pelo WhatsApp.</p>
               <strong>{contact.phone} <span aria-hidden="true">→</span></strong>
             </a>
             <a className="contact-option" href={contact.emailHref}>

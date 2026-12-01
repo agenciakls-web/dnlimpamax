@@ -1,10 +1,10 @@
 import SectionHeading from "@/components/section-heading"
 import ServiceGrid from "@/components/service-grid"
-import { contact } from "@/lib/site-data"
+import { contact } from "@/app/site-data"
 
 export const metadata = {
   title: "Serviços",
-  description: "Conheça os serviços de higienização e cuidado de estofados da MaxClean.",
+  description: "Conheça os serviços de higienização e cuidado de estofados da DN Limpa Max.",
 }
 
 export default function ServicesPage() {
@@ -12,7 +12,7 @@ export default function ServicesPage() {
     <main>
       <section className="subpage-hero subpage-hero--services">
         <div className="container subpage-hero-content">
-          <p className="eyebrow eyebrow--light">Serviços MaxClean</p>
+          <p className="eyebrow eyebrow--light">Serviços DN Limpa Max</p>
           <h1>O cuidado certo para cada estofado.</h1>
           <p>Conheça nossas opções de higienização e conservação para a sua casa ou empresa.</p>
         </div>

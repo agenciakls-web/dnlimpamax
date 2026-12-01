@@ -1,10 +1,10 @@
 import Image from "next/image"
 import SectionHeading from "@/components/section-heading"
-import { contact } from "@/lib/site-data"
+import { contact } from "@/app/site-data"
 
 export const metadata = {
   title: "Sobre nós",
-  description: "Conheça a MaxClean e o cuidado por trás dos serviços de higienização de estofados.",
+  description: "Conheça a DN Limpa Max e o cuidado por trás dos serviços de higienização de estofados.",
 }
 
 export default function AboutPage() {
@@ -14,7 +14,7 @@ export default function AboutPage() {
         <div className="container subpage-hero-content">
           <p className="eyebrow eyebrow--light">Quem somos</p>
           <h1>Cuidado profissional, feito para o seu espaço.</h1>
-          <p>A MaxClean ajuda você a cuidar dos estofados que fazem parte da sua rotina.</p>
+          <p>A DN Limpa Max ajuda você a cuidar dos estofados que fazem parte da sua rotina.</p>
         </div>
       </section>
       <section className="section">
@@ -25,7 +25,7 @@ export default function AboutPage() {
           <div className="about-copy">
             <SectionHeading
               align="left"
-              eyebrow="Sobre a MaxClean"
+              eyebrow="Sobre a DN Limpa Max"
               title="Mais cuidado para o que faz parte da sua casa."
               description="Trabalhamos com higienização e cuidados especializados para estofados, tapetes, colchões e outras superfícies."
             />

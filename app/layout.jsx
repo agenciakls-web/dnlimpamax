@@ -5,16 +5,16 @@ import "./globals.css"
 
 export const metadata = {
   title: {
-    default: "MaxClean | Higienização de estofados",
-    template: "%s | MaxClean",
+    default: "DN Limpa Max | Limpeza e higienização de estofados",
+    template: "%s | DN Limpa Max",
   },
   description:
-    "Higienização profissional de sofás, colchões, cadeiras e outros estofados. Peça um orçamento à MaxClean.",
-  applicationName: "MaxClean",
+    "Limpeza e higienização profissional de sofás, colchões, cadeiras e outros estofados. Peça um orçamento à DN Limpa Max.",
+  applicationName: "DN Limpa Max",
   openGraph: {
-    title: "MaxClean | Higienização de estofados",
+    title: "DN Limpa Max | Limpeza e higienização de estofados",
     description:
-      "Cuidado profissional para renovar seus estofados. Fale com a equipe MaxClean.",
+      "Cuidado profissional para renovar seus estofados. Fale com a equipe DN Limpa Max.",
     locale: "pt_BR",
     type: "website",
   },

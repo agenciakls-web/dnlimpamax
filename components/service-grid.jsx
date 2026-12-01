@@ -1,6 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
-import { services as allServices } from "@/lib/site-data"
+import { services as allServices } from "@/app/site-data"
 
 export default function ServiceGrid({ services = allServices }) {
   return (
