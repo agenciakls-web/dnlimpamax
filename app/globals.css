@@ -2,8 +2,8 @@
   --navy: #123a58;
   --navy-deep: #0b2d47;
   --blue: #1678a5;
-  --green: #159b72;
-  --lime: #12f6fd;
+  --green: #0ad2fd;
+  --lime: #0ad2fd;
   --ink: #182b3a;
   --muted: #667985;
   --line: #e2e9e9;
@@ -35,8 +35,8 @@ img { display: block; }
 .button { min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 0 24px; border: 1px solid transparent; border-radius: 999px; font-size: 14px; font-weight: 700; transition: transform .2s ease, background .2s ease, color .2s ease; }
 .button:hover { transform: translateY(-2px); }
 .button--small { min-height: 43px; padding-inline: 18px; font-size: 13px; }
-.button--green { background: var(--green); color: white; box-shadow: 0 10px 24px rgba(21,155,114,.2); }
-.button--green:hover { background: #0d835f; }
+.button--green { background: var(--green); color: var(--navy-deep); box-shadow: 0 10px 24px rgba(10,210,253,.2); }
+.button--green:hover { background: #089ed0; color: white; }
 .button--outline { border-color: rgba(255,255,255,.65); color: white; background: rgba(255,255,255,.05); }
 .button--outline:hover { background: white; color: var(--navy); }
 .button--white { background: white; color: var(--navy); }
@@ -55,7 +55,7 @@ img { display: block; }
 .desktop-services > summary, .mobile-services > summary { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #49606d; font-size: 14px; font-weight: 600; cursor: pointer; list-style: none; }
 .desktop-services > summary::-webkit-details-marker, .mobile-services > summary::-webkit-details-marker { display: none; }
 .desktop-services > summary:hover, .mobile-services > summary:hover { color: var(--green); }
-.desktop-services > summary:focus-visible, .mobile-services > summary:focus-visible, .mobile-menu > summary:focus-visible, .service-faq-list summary:focus-visible { outline: 3px solid rgba(21,155,114,.55); outline-offset: 3px; }
+.desktop-services > summary:focus-visible, .mobile-services > summary:focus-visible, .mobile-menu > summary:focus-visible, .service-faq-list summary:focus-visible { outline: 3px solid rgba(10,210,253,.55); outline-offset: 3px; }
 .service-menu-chevron { width: 8px; height: 8px; display: inline-block; flex: 0 0 8px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .2s ease; }
 .desktop-services[open] .service-menu-chevron, .mobile-services[open] .service-menu-chevron { transform: rotate(225deg); }
 .desktop-service-links { position: absolute; top: calc(100% + 18px); left: -20px; z-index: 30; width: 275px; max-height: min(70vh, 430px); overflow-y: auto; display: grid; gap: 2px; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: white; box-shadow: 0 20px 45px rgba(11,45,71,.16); }
@@ -80,7 +80,7 @@ img { display: block; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero .button { padding-inline: 18px; }
 .hero-note { display: flex; align-items: center; gap: 9px; margin-top: 28px; color: #d5e2e9; font-size: 13px; }
-.hero-note-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 5px rgba(18,246,253,.15); }
+.hero-note-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 5px rgba(10,210,253,.15); }
 .hero-image { position: relative; min-height: 470px; overflow: hidden; margin: 0; background: transparent; }
 .hero-image img { object-fit: contain; object-position: center; }
 
@@ -93,7 +93,7 @@ img { display: block; }
 .section-services { background: #fff; }
 .service-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
 .service-card { overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: white; transition: transform .24s ease, box-shadow .24s ease, border-color .24s ease; }
-.service-card:hover { transform: translateY(-5px); border-color: rgba(21,155,114,.42); box-shadow: 0 20px 45px rgba(18,58,88,.1); }
+.service-card:hover { transform: translateY(-5px); border-color: rgba(10,210,253,.42); box-shadow: 0 20px 45px rgba(18,58,88,.1); }
 .service-card-image { position: relative; aspect-ratio: 1.32; overflow: hidden; background: var(--mist); }
 .service-card-image img { object-fit: cover; transition: transform .4s ease; }
 .service-card:hover .service-card-image img { transform: scale(1.045); }
@@ -115,7 +115,7 @@ img { display: block; }
 .benefits-copy .section-heading { margin-bottom: 24px; }
 .check-list { display: grid; gap: 19px; margin: 0 0 27px; padding: 0; list-style: none; }
 .check-list li { display: flex; align-items: flex-start; gap: 13px; }
-.check-list li > span { width: 25px; height: 25px; flex: 0 0 25px; display: grid; place-items: center; border-radius: 50%; color: var(--green); background: #e1f2eb; font-size: 13px; font-weight: 800; }
+.check-list li > span { width: 25px; height: 25px; flex: 0 0 25px; display: grid; place-items: center; border-radius: 50%; color: var(--green); background: #d9f9fc; font-size: 13px; font-weight: 800; }
 .check-list strong { font-size: 14px; }
 .check-list p { margin: 4px 0 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
 .results-section { background: white; }
@@ -165,7 +165,7 @@ img { display: block; }
 .service-process-section { background: var(--mist); }
 .service-process-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
 .service-process-card { min-height: 210px; padding: 25px; border-radius: 16px; background: white; box-shadow: 0 12px 32px rgba(18,58,88,.05); }
-.service-process-number { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; color: var(--green); background: #e5f3ed; font-size: 11px; font-weight: 800; }
+.service-process-number { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; color: var(--green); background: #d9f9fc; font-size: 11px; font-weight: 800; }
 .service-process-card h2 { margin: 22px 0 8px; font-family: Manrope, sans-serif; font-size: 18px; }
 .service-process-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
 .service-faq-section { background: white; }
