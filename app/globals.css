@@ -3,7 +3,7 @@
   --navy-deep: #0b2d47;
   --blue: #1678a5;
   --green: #159b72;
-  --lime: #b8db51;
+  --lime: #12f6fd;
   --ink: #182b3a;
   --muted: #667985;
   --line: #e2e9e9;
@@ -80,7 +80,7 @@ img { display: block; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero .button { padding-inline: 18px; }
 .hero-note { display: flex; align-items: center; gap: 9px; margin-top: 28px; color: #d5e2e9; font-size: 13px; }
-.hero-note-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 5px rgba(184,219,81,.15); }
+.hero-note-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 5px rgba(18,246,253,.15); }
 .hero-image { position: relative; min-height: 470px; overflow: hidden; margin: 0; background: transparent; }
 .hero-image img { object-fit: contain; object-position: center; }
 
