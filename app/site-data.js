@@ -1,11 +1,11 @@
 export const contact = {
-  phone: "+55 21 97650-2597",
-  phoneHref: "https://wa.me/5521976502597?text=Ol%C3%A1%2C%20vim%20pelo%20site!",
-  whatsappNumber: "5521976502597",
+  phone: "+55 21 99732-3799",
+  phoneHref: "https://wa.me/5521997323799?text=Ol%C3%A1%2C%20vim%20pelo%20site!",
+  whatsappNumber: "5521997323799",
   email: "dnlimpamax@gmail.com",
   emailHref: "mailto:dnlimpamax@gmail.com",
   whatsappHref:
-    "https://wa.me/5521976502597?text=Ol%C3%A1%2C%20vim%20pelo%20site!",
+    "https://wa.me/5521997323799?text=Ol%C3%A1%2C%20vim%20pelo%20site!",
 }
 
 export function getServiceWhatsAppHref(serviceTitle) {
