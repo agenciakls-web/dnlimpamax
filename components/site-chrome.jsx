@@ -6,13 +6,13 @@ import SiteHeader from "@/components/site-header"
 
 export default function SiteChrome({ children }) {
   const pathname = usePathname()
-  const isLinkBio = pathname === "/link-bio"
+  const isStandaloneLinksPage = pathname === "/links"
 
   return (
     <>
-      {!isLinkBio && <SiteHeader />}
+      {!isStandaloneLinksPage && <SiteHeader />}
       {children}
-      {!isLinkBio && <SiteFooter />}
+      {!isStandaloneLinksPage && <SiteFooter />}
     </>
   )
 }
