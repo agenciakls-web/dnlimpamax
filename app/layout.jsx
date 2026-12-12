@@ -1,5 +1,4 @@
-import SiteFooter from "@/components/site-footer"
-import SiteHeader from "@/components/site-header"
+import SiteChrome from "@/components/site-chrome"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 
@@ -51,9 +50,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-        <SiteHeader />
-        {children}
-        <SiteFooter />
+        <SiteChrome>{children}</SiteChrome>
         <Analytics />
       </body>
     </html>
