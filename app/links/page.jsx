@@ -11,16 +11,16 @@ const links = [
     href: "https://wa.me/5521997323799?text=Ol%C3%A1%2C%20vim%20pelo%20site!",
   },
   {
+    label: "Conheça nosso site",
+    href: "https://dnlimpamax.com.br/",
+  },
+  {
     label: "Instagram",
     href: "https://www.instagram.com/dnlimpamax/",
   },
   {
     label: "Facebook",
     href: "https://facebook.com/dnlimpamax",
-  },
-  {
-    label: "Conheça nosso site",
-    href: "https://dnlimpamax.com.br/",
   },
 ]
 
